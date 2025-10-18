@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> 
+    <h3><img id="log" src="log.jpg" alt="" style="height:40px; vertical-align:middle; margin-right:8px;"> Character Counter</h3>
+    <img id="toggle-dark" src="white_img.png" alt="Basculer le mode sombre" />
+  </header>
+
+  <main>
+    <h1>Analyze your text <br>in real-time</h1>
+
+    <textarea id="texte" placeholder="Start typing here...(or paste your text)"></textarea>
+
+    <div class="check">
+      <label><input type="checkbox" id="spaces"> Exclude Spaces</label>
+      <label>Set Character Limit: <input type="number" id="limit" min="1" style="width:80px;"></label>
+       <p id="readingTime">Approx. reading time: 0 minute</p>
+    </div>
+
+    <div class="stats">
+      <div class="box character"><span id="charCount">00</span><br>Total Character</div>
+      <div class="box word"><span id="wordCount">00</span><br>Word Count</div>
+      <div class="box sentence"><span id="sentenceCount">00</span><br>Sentence Count</div>
+    </div>
+
+   
+    <p class="warning" id="warning"></p>
+
+    <div class="letter-density" id="letterDensityContainer">
+      <h3>Letter Density</h3>
+    </div>
+  </main>
+  
+<script src="script.js"></script>
+</body>
+</html>
